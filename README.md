@@ -103,6 +103,7 @@
 | EPFO | Employee Provident Fund data | `API Key` | [Docs](https://www.epfindia.gov.in/site_en/api.php) |
 | Income Tax India | IT department e-filing API | `OAuth` | [Docs](https://developer.incometax.gov.in/) |
 | FSSAI | Food license verification | `API Key` | [Docs](https://foscos.fssai.gov.in/) |
+| India Holidays | Indian public holidays 2026-2027 as free JSON, from official DoPT lists | `None` | [Docs](https://klakhotia96.github.io/india-holidays/) |
 
 ---
 
